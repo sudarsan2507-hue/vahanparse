@@ -160,13 +160,7 @@
   <h1 class="disp">Every EV in India, and the chargers it has to share.</h1>
   <p class="lead">VahanVerse puts VAHAN's EV registrations next to the public chargers that actually exist — so you can see, state by state, where charging is enough and where it is not. Here is the whole picture, on one page.</p>
   <div class="cta"><a class="btn solid" href="app.html">Open the live platform</a><a class="btn ghost" href="#map">See the state map</a></div>
-  <div class="count" id="cd">
-    <div><b id="cd-d">--</b><span>days</span></div>
-    <div><b id="cd-h">--</b><span>hours</span></div>
-    <div><b id="cd-m">--</b><span>minutes</span></div>
-    <div><b id="cd-s">--</b><span>seconds</span></div>
-  </div>
-  <div class="cdlbl">to the Round 2 finale &middot; Techfest, IIT Bombay</div>
+  <div class="cdlbl" style="margin-top:22px">Built for the Round 2 finale &middot; Techfest 2026-27, IIT Bombay</div>
   <div class="stats">
     <div class="stat"><div class="v" data-count="23.46" data-dec="2" data-suffix=" lakh">23.46 lakh</div><div class="k">EVs registered in 2025, across the states shown (VAHAN)</div></div>
     <div class="stat"><div class="v" data-count="28725" data-sep="1">28,725</div><div class="k">public charging stations they share (Ministry of Power, Dec 2025)</div></div>
@@ -811,19 +805,6 @@ applyFilter();
   // duplicate marquee content for seamless loop
   var mq=document.getElementById('mq'); if(mq) mq.innerHTML+=mq.innerHTML;
 
-  // countdown
-  var target=new Date('2026-12-16T09:00:00+05:30').getTime();
-  function tick(){
-    var d=target-Date.now(); if(d<0) d=0;
-    var s=Math.floor(d/1000), dd=Math.floor(s/86400), hh=Math.floor(s%86400/3600), mm=Math.floor(s%3600/60), ss=s%60;
-    var f=function(n){return (n<10?'0':'')+n;};
-    var e;
-    if((e=document.getElementById('cd-d'))) e.textContent=dd;
-    if((e=document.getElementById('cd-h'))) e.textContent=f(hh);
-    if((e=document.getElementById('cd-m'))) e.textContent=f(mm);
-    if((e=document.getElementById('cd-s'))) e.textContent=f(ss);
-  }
-  tick(); setInterval(tick,1000);
 
   // counters
   var done=false;
